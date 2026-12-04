@@ -1,6 +1,6 @@
 lst = []
 
-with open("day_1_input.txt", "r", encoding="utf-8") as file:
+with open("inputs/day_1.txt", "r", encoding="utf-8") as file:
 
     for line in file:
         cleaned = line.strip()
